@@ -1,4 +1,3 @@
-# mei-gay
 <!DOCTYPE html>
 <html lang="vi">
 <head>
